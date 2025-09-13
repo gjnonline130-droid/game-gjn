@@ -1,0 +1,5 @@
+{
+  "name": "Custom Picture Memory Game",
+  "description": "A classic picture matching memory game where you can upload your own images to customize the cards. Test your memory and have fun with personalized pictures of friends, family, or your favorite things.",
+  "requestFramePermissions": []
+}
